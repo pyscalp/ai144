@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  @apply text-gray-800 bg-white;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Merriweather', serif;
+  @apply text-gray-900;
+}
+
+/* Custom styles for NavLink active state */
+.nav-link-active {
+  @apply text-primary font-semibold border-b-2 border-primary;
+}
+
+.nav-link-inactive {
+  @apply text-gray-600 hover:text-primary transition-colors duration-300;
+}
+
+/* Custom styles for button variants */
+.btn-primary {
+  @apply bg-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-all duration-300 shadow-md;
+}
+
+.btn-secondary {
+  @apply bg-secondary text-white px-6 py-3 rounded-lg font-semibold hover:bg-emerald-600 transition-all duration-300 shadow-md;
+}
+
+.btn-outline {
+  @apply border border-primary text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary hover:text-white transition-all duration-300;
+}
+
+/* Form input styles */
+.form-input {
+  @apply w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-200;
+}
+
+.form-textarea {
+  @apply w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-200 resize-y;
+}
+
+.form-error {
+  @apply text-red-500 text-sm mt-1;
+}
